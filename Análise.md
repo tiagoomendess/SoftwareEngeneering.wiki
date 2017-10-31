@@ -2,38 +2,38 @@
 # Análise
 
 A análise é uma fase muito importante no ciclo de de vida de um projeto, seja ele de software ou não. É nesta faze que ...
-### Contexto
+#### Contexto
 
 Desta forma, iremos realizar um projeto direcionado para a uma Câmara Municipal, que irá criar uma interface adicional de comunicação entre o Município e os seus utilizadores de serviços, como por exemplo o abastecimento de água.
 
-### Descrição do Problema
+#### Descrição do Problema
 
 A autarquia pretende implementar um quiosque na sua área de atendimento aos cidadãos, para que estes possam realizar algumas tarefas de forma autónoma sem a necessidade do atendimento de um colaborador.
 
-### Stakeholders
+#### Stakeholders
 
 Os intervenientes neste projeto serão:
 * Câmara Municipal
 * Cidadãos Munícipes
 * Analistas do Projeto
 
-### Objetivos de Negócio e Benefícios
+#### Objetivos de Negócio e Benefícios
 
 O Principal objetivo deste projeto é disponibilizar uma nova forma de interação entre os cidadãos e os serviços que estes utilizam, providenciando ao cidadão uma alternativa às filas de espera, e diminuindo os custos da instituição governamental tanto a nível de recursos humanos como de manutenção da via pública.
 
 ## Âmbito da aplicação da solução de software
 
-### Funções do sistema:
+#### Funções do sistema:
 * Gestão dos serviços de água 
 * Registo de avarias do Saneamento
 * Manutenção das áreas publicas
 
-### Objectivos do sistema :
+#### Objectivos do sistema :
 O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, registe avarias detetadas no saneamento e comunique problemas nos espaços públicos.
 * Melhorar a comunicação entre autarquia e munícipes 
 * Facilitar a gestão individual do cidadão 
 
-### Lista de features do sistema:
+#### Lista de features do sistema:
 * Gestão de serviço de água: futuras anteriores, leitura do consumo, registo de avarias
 * Registo de avarias do saneamento
 * Manutenção das áreas publicas: comunicar problemas em espaços publicos como por exemplo buracos na estrada, avarias na eliminação. 
