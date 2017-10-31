@@ -1,5 +1,5 @@
 [< Voltar](https://github.com/tiagoomendess/SoftwareEngeneering/wiki/Home)
-# Análise
+# **Análise**
 
 A análise é uma fase muito importante no ciclo de de vida de um projeto, seja ele de software ou não. É nesta faze que ...
 ### Contexto
@@ -21,7 +21,7 @@ Os intervenientes neste projeto serão:
 
 O Principal objetivo deste projeto é disponibilizar uma nova forma de interação entre os cidadãos e os serviços que estes utilizam, providenciando ao cidadão uma alternativa às filas de espera, e diminuindo os custos da instituição governamental tanto a nível de recursos humanos como de manutenção da via pública.
 
-## Âmbito da aplicação da solução de software
+## *Âmbito da aplicação da solução de software*
 
 ### Funções do sistema:
 * Gestão dos serviços de água 
@@ -38,7 +38,7 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 * Registo de avarias do saneamento
 * Manutenção das áreas publicas: comunicar problemas em espaços publicos como por exemplo buracos na estrada, avarias na eliminação. 
 
-## Requisitos Funcionais 
+## *Requisitos Funcionais* 
 
 
 
