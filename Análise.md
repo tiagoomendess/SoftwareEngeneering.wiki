@@ -41,11 +41,11 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 # Requisitos Funcionais 
 
 ID        | Requesito                    | Descrição | MOSCOW
---------- | ---------------------------  |
-RF 01     | Acesso ao sistema            |
-RF 02     | Água                         |
-RF 03     | Saneamento                   |
-RF 04     | Manutenção de áreas públicas |
-RF 05     | Serviço Web                  |
+--------- | ---------------------------- | --------- |
+RF 01     | Acesso ao sistema            |           |
+RF 02     | Água                         |           |
+RF 03     | Saneamento                   |           |
+RF 04     | Manutenção de áreas públicas |           | 
+RF 05     | Serviço Web                  |           |
 
 
