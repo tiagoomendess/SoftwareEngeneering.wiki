@@ -28,7 +28,7 @@ O Principal objetivo deste projeto é disponibilizar uma nova forma de interaç�
 * Registo de avarias do Saneamento
 * Manutenção das áreas publicas
 
-## Objectivos do Sistema :
+## Objectivos do sistema :
 O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, registe avarias detetadas no saneamento e comunique problemas nos espaços públicos.
 * Melhorar a comunicação entre autarquia e munícipes 
 * Facilitar a gestão individual do cidadão 
@@ -40,5 +40,11 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 # Requisitos Funcionais 
 
+Alimentos | Preço
+--------- | ------
+Arroz     | R$ 10
+Feijão    | R$ 8
+Batata    | R$ 7
+Macarrão  | R$ 8
 
 
