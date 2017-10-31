@@ -2,8 +2,7 @@
 
 Na Unidade Curricular Engenharia de Software na Licenciatura de Engenharia de Sistemas Informáticos, foi nos proposto a realização de um projeto que visa colocar em prática os conhecimentos lecionados, e ao mesmo tempo, ganhar experiência com problemas do mundo real.
 
-## Quem somos
-
+## Equipa
 *   Jonas Andrade - 10506
 *   Tiago Mendes  - 10603
 *   José Oliveira - 12148
