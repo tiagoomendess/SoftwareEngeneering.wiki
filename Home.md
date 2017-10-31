@@ -15,8 +15,5 @@ Na Unidade Curricular Engenharia de Software na Licenciatura de Engenharia de Si
 3. [Implementação](https://github.com/tiagoomendess/SoftwareEngeneering/wiki/Implementação)
 
 
-### Notas
 
-Para a criação dos diagramas foi utilizado o software [Visual Paradigm](https://www.visual-paradigm.com/)
- com licença escolar.
 
