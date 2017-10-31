@@ -40,11 +40,12 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 # Requisitos Funcionais 
 
-Alimentos | Preço
+ID        | Requesito | Descrição | MOSCOW
 --------- | ------
-Arroz     | R$ 10
-Feijão    | R$ 8
-Batata    | R$ 7
-Macarrão  | R$ 8
+RF 01     | Acesso ao sistema |
+RF 02     | Água |
+RF 03     | Saneamento |
+RF 04     | Manutenção de áreas públicas !
+RF 05     | Serviço Web |
 
 
