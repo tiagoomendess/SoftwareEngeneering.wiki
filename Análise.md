@@ -40,13 +40,6 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 ## **Requisitos Funcionais** 
 
-| ID         | Requesito            | Descrição | MOSCOW |
-| ---------- |:--------------------:|:----------:|       |
-| RF 01      | Acesso ao Sistema |    Must    |          |
-| RF 02      | Água              |    Must    |          |
-| RF 03      | Saneamento        |    Must    |          |
-| RF 04      | Manutenção de areas publicas     |  Must|
-| RF 05      | Serviço Web       |    Must    |          |
 
 
 
