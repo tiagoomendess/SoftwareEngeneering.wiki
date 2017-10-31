@@ -40,7 +40,7 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 ## **Requisitos Funcionais** 
 
-| ID | Nome da UC                   | Prioridade |
+| ID         | Requesito            | Descrição | MOSCOW
 | ---------- |:--------------------:|:----------:|
 | RF 01      | Acesso ao Sistema |    Must    |
 | RF 02      | Água              |    Must    |
