@@ -5,8 +5,8 @@ Na Unidade Curricular Engenharia de Software na Licenciatura de Engenharia de Si
 ## Quem somos
 
 *   Jonas Andrade - 10506
-*   José Oliveira - 12148
 *   Tiago Mendes  - 10603
+*   José Oliveira - 12148
 
 ## Índice
 
