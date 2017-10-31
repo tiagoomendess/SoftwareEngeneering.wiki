@@ -20,3 +20,25 @@ Os intervenientes neste projeto serão:
 ## Objetivos de Negócio e Benefícios
 
 O Principal objetivo deste projeto é disponibilizar uma nova forma de interação entre os cidadãos e os serviços que estes utilizam, providenciando ao cidadão uma alternativa às filas de espera, e diminuindo os custos da instituição governamental tanto a nível de recursos humanos como de manutenção da via pública.
+
+# Âmbito da aplicação da solução de software
+
+##Funções do sistema:
+* Gestão dos serviços de água 
+* Registo de avarias do Saneamento
+* Manutenção das áreas publicas
+
+## Objectivos do Sistema :
+O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, registe avarias detetadas no saneamento e comunique problemas nos espaços públicos.
+* Melhorar a comunicação entre autarquia e munícipes 
+* Facilitar a gestão individual do cidadão 
+
+## Lista de features do sistema:
+* Gestão de serviço de água: futuras anteriores, leitura do consumo, registo de avarias
+* Registo de avarias do saneamento
+* Manutenção das áreas publicas: comunicar problemas em espaços publicos como por exemplo buracos na estrada, avarias na eliminação. 
+
+#Requisitos Funcionais 
+
+
+
