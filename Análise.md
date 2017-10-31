@@ -23,7 +23,7 @@ O Principal objetivo deste projeto é disponibilizar uma nova forma de interaç�
 
 # Âmbito da aplicação da solução de software
 
-##Funções do sistema:
+## Funções do sistema:
 * Gestão dos serviços de água 
 * Registo de avarias do Saneamento
 * Manutenção das áreas publicas
@@ -38,7 +38,7 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 * Registo de avarias do saneamento
 * Manutenção das áreas publicas: comunicar problemas em espaços publicos como por exemplo buracos na estrada, avarias na eliminação. 
 
-#Requisitos Funcionais 
+# Requisitos Funcionais 
 
 
 
