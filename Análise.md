@@ -38,7 +38,15 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 * Registo de avarias do saneamento
 * Manutenção das áreas publicas: comunicar problemas em espaços públicos como por exemplo buracos na estrada, avarias na eliminação. 
 
-## **Requisitos Funcionais** 
+## **Requisitos Funcionais**
+
+| ID | TAG | Requisito | Descrição | MOSCOW |
+|----|-----|-----------|-----------|--------|
+
+## **Requisitos Não Funcionais** 
+
+| ID | TAG | Requisito | Descrição | MOSCOW |
+|----|-----|-----------|-----------|--------|
 
 
 
