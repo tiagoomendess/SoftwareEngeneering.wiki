@@ -42,18 +42,18 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 | ID | TAG | Requisito | Descrição | MOSCOW |
 |----|-----|-----------|-----------|--------|
-|RF 01| Acesso ao Sistema | Ecrã de login de acesso | O sistema tem de possuir ecrã de login que impeça a utilização por parte de agentes não autorizados, só munícipes poderão utilizar a plataforma. | Must
+|RF01| Acesso ao Sistema | Ecrã de login de acesso | O sistema tem de possuir ecrã de login que impeça a utilização por parte de agentes não autorizados, só munícipes poderão utilizar a plataforma. | Must
 |RF02 | Acesso ao sistema | Registo de Munícipe | O sistema tem de possuir um ecrã de pedido de registo de cidadãos, para que posteriormente, após aprovação da administração, tenha acesso ao sistema, sendo enviado por carta para o seu domicílio as credenciais de acesso. O Registo deverá conter Nome do cidadão, Data de nascimento, Morada e Numero de Contribuinte| Must |
-| RF 03 | Acesso ao sistema | Reposição da palavra passe | A aplicação tem de permitir realizar a reposição da palavra passe do cidadão em caso de esquecimento ou erro na palavra-passe. | MUST |
+| RF03 | Acesso ao sistema | Reposição da palavra passe | A aplicação tem de permitir realizar a reposição da palavra passe do cidadão em caso de esquecimento ou erro na palavra-passe. | MUST |
 
 
 ## **Requisitos Não Funcionais** 
 
 | ID | Requisito | Descrição | MOSCOW |
 |----|-----------|-----------|--------|
-| RFN 01 | Interface Simples | Devido ao grande público-alvo, a plataforma deve ser simples, com uma interface intuitiva para que seja acessível a toda população. | MUST |
-| RNF 02 | Integração | A plataforma deverá estar preparada para comunicação externas de web services para autenticação | Must |
-| RNF 03 | Segurança e Privacidade | A natureza das informações tratadas na aplicação são sensíveis e pessoais, dai a aplicação deve ter vários procedimentos de segurança | Must |
+| RFN01 | Interface Simples | Devido ao grande público-alvo, a plataforma deve ser simples, com uma interface intuitiva para que seja acessível a toda população. | MUST |
+| RNF02 | Integração | A plataforma deverá estar preparada para comunicação externas de web services para autenticação | Must |
+| RNF03 | Segurança e Privacidade | A natureza das informações tratadas na aplicação são sensíveis e pessoais, dai a aplicação deve ter vários procedimentos de segurança | Must |
 
 
 
