@@ -49,8 +49,11 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 
 ## **Requisitos Não Funcionais** 
 
-| ID | TAG | Requisito | Descrição | MOSCOW |
-|----|-----|-----------|-----------|--------|
+| ID | Requisito | Descrição | MOSCOW |
+|----|-----------|-----------|--------|
+| RFN 01 | Interface Simples | Devido ao grande público-alvo, a plataforma deve ser simples, com uma interface intuitiva para que seja acessível a toda população. | MUST |
+| RNF 02 | Integração | A plataforma deverá estar preparada para comunicação externas de web services para autenticação | Must |
+| RNF 03 | Segurança e Privacidade | A natureza das informações tratadas na aplicação são sensíveis e pessoais, dai a aplicação deve ter vários procedimentos de segurança | Must |
 
 
 
