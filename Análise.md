@@ -43,8 +43,7 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 | ID | TAG | Requisito | Descrição | MOSCOW |
 |----|-----|-----------|-----------|--------|
 |RF 01| Acesso ao Sistema | Ecrã de login de acesso | O sistema tem de possuir ecrã de login que impeça a utilização por parte de agentes não autorizados, só munícipes poderão utilizar a plataforma. | Must
-|RF02 | Acesso ao sistema | Registo de Munícipe | O sistema tem de possuir um ecrã de pedido de registo de cidadãos, para que posteriormente, após aprovação da administração, tenha acesso ao sistema, sendo enviado por carta para o seu domicílio as credenciais de acesso.
-| Must |
+|RF02 | Acesso ao sistema | Registo de Munícipe | O sistema tem de possuir um ecrã de pedido de registo de cidadãos, para que posteriormente, após aprovação da administração, tenha acesso ao sistema, sendo enviado por carta para o seu domicílio as credenciais de acesso. | Must |
 
 ## **Requisitos Não Funcionais** 
 
