@@ -49,6 +49,12 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 | RF05 | Água | Comunicar Consumo | O sistema deve permitir comunicar a leitura do consumo de água do respetivo período. | Must |
 | RF06 | Água | Registar Avarias | O sistema deve permitir que se consiga registar avarias que tenham sido detetadas. | Must |
 | RF07 | Saneamento | Registar Avarias | O sistema deve permitir que se consiga registar avarias detetadas no saneamento. | Must |
+| RF08 | Manutenção de Áreas Públicas | Comunicação de Problemas | O sistema deve permitir que possam ser comunicadas problemas que tenham sido detetados nos espaços públicos, como por exemplo buracos na via publica ou avarias na iluminação etc... | Must |
+| RF09 | Manutenção de Áreas Públicas | Carregar Imagens | O sistema deve permitir que sejam incluídas/inseridas imagens que mostrem avarias ou problemas detetados nos espaços públicos. | Must |
+| RF10 | Serviço Web | Aplicação WEB | A aplicação deverá estar preparada para integrar com o sistema de faturação da
+Câmara Municipal para que seja possível consultar os dados de faturação. | Sould |
+| RF11 | Serviço Web | Controlo de Acessos | Deverá ser possível a autenticação pelas contas da Google e do Facebook, depois de validado o acesso ao cidadão. | Should |
+| RF12 | Serviço Web | Web Services | A aplicação deverá estar preparada com um web service que permite registar leituras da agua. A ideia é ter um formulário no website do municipio que faz uso desse mesmo web service | Must |
 
 
 
