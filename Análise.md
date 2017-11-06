@@ -64,6 +64,11 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 | RFN01 | Interface Simples | Devido ao grande público-alvo, a plataforma deve ser simples, com uma interface intuitiva para que seja acessível a toda população. | MUST |
 | RNF02 | Integração | A plataforma deverá estar preparada para comunicação externas de web services para autenticação | Must |
 | RNF03 | Segurança e Privacidade | A natureza das informações tratadas na aplicação são sensíveis e pessoais, dai a aplicação deve ter vários procedimentos de segurança | Must |
+| RNF04 | Desempenho | A plataforma mesmo sendo uma plataforma web, deve ser rápida no envio de transação de informações com o servidor | Must |
+| RNF05 | Acesso a Dados | A plataforma deverá ter acesso a dados do município para que estes sejam apresentados ao utilizador | Must |
+| RNF06 | Caso de Falha | A plataforma deve estar preparada com um sistema de log onde regista todas operações e a certificar se que todas as operações feitas pela rede seja feita com sucesso | Should |
+| RNF07 | Arquitetura | Deve ser implementada uma programação por camadas para garantir melhor organização de código e maior segurança | Should |
+| RNF08 | Atualizações | A plataforma será atualizada ao logo do tempo mesmo apos a sua implementação | Could |
 
 
 
