@@ -45,6 +45,11 @@ O sistema irá permitir que qualquer cidadão consulte o seu serviço de água, 
 |RF01| Acesso ao Sistema | Ecrã de login de acesso | O sistema tem de possuir ecrã de login que impeça a utilização por parte de agentes não autorizados, só munícipes poderão utilizar a plataforma. | Must
 |RF02 | Acesso ao sistema | Registo de Munícipe | O sistema tem de possuir um ecrã de pedido de registo de cidadãos, para que posteriormente, após aprovação da administração, tenha acesso ao sistema, sendo enviado por carta para o seu domicílio as credenciais de acesso. O Registo deverá conter Nome do cidadão, Data de nascimento, Morada e Numero de Contribuinte| Must |
 | RF03 | Acesso ao sistema | Reposição da palavra passe | A aplicação tem de permitir realizar a reposição da palavra passe do cidadão em caso de esquecimento ou erro na palavra-passe. | MUST |
+| RF04 | Água | Consultar Faturas antigas | O sistema deve permitir consultar as faturas antigas, de meses e anos transatos. | Must |
+| RF05 | Água | Comunicar Consumo | O sistema deve permitir comunicar a leitura do consumo de água do respetivo período. | Must |
+| RF06 | Água | Registar Avarias | O sistema deve permitir que se consiga registar avarias que tenham sido detetadas. | Must |
+| RF07 | Saneamento | Registar Avarias | O sistema deve permitir que se consiga registar avarias detetadas no saneamento. | Must |
+
 
 
 ## **Requisitos Não Funcionais** 
