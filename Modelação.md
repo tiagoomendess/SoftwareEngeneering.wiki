@@ -7,3 +7,6 @@ Nesta página será apresentada a modelação do projecto.
 ### Diagrama de Classes
 ![](https://i.imgur.com/WEiJC4Z.png)
 
+### Mockups
+
+
