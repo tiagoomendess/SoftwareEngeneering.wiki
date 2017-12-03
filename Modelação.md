@@ -20,6 +20,12 @@ Nesta página será apresentada a modelação do projecto.
 
 ![](https://i.imgur.com/4RSO3gY.png)
 
+![](https://i.imgur.com/q3Doerw.png)
+
+![](https://i.imgur.com/4o04pfO.png)
+
+![](https://i.imgur.com/JY2oykK.png)
+
 
 
 
